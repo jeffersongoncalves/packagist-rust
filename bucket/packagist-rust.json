@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.0/packagist-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "503f7f085f5324cf6c3f198edd6e385f1fa17f13ce2e2045e0e2f1b9ac2868a6"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.0/packagist-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "b5afec47dbfa6602042001975c0f22954b0bd85f42e88b8699b94287a5e7ce65"
     }
   },
   "bin": "packagist.exe",
