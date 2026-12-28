@@ -1,17 +1,17 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Publish and manage Composer packages on Packagist from the terminal: submit, update, list, info, show.",
   "homepage": "https://github.com/jeffersongoncalves/packagist-rust",
   "license": "MIT",
   "notes": "Installs as `packagist`. Run `composer global remove jeffersongoncalves/packagist-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.0/packagist-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "503f7f085f5324cf6c3f198edd6e385f1fa17f13ce2e2045e0e2f1b9ac2868a6"
+      "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.1/packagist-rust-0.1.1-x86_64-pc-windows-msvc.zip",
+      "hash": "d026706d8943e9b25a90fee955d13f295f248adf34e157bd3caf09904e89b448"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.0/packagist-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "b5afec47dbfa6602042001975c0f22954b0bd85f42e88b8699b94287a5e7ce65"
+      "url": "https://github.com/jeffersongoncalves/packagist-rust/releases/download/0.1.1/packagist-rust-0.1.1-aarch64-pc-windows-msvc.zip",
+      "hash": "20268426a676b4a53dc0148356d36333b69d3b12d27ba750f5ac6c32d2e14203"
     }
   },
   "bin": "packagist.exe",
