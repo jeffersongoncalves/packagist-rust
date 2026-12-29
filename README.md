@@ -40,7 +40,7 @@ winget install JeffersonGoncalves.PackagistRust
 **Cargo**
 
 ```console
-cargo install packagist-rust
+cargo install jeffersongoncalves-packagist-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/packagist-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `packagist.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
