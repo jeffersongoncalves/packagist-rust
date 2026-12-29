@@ -1,6 +1,6 @@
 [package]
-name = "packagist-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-packagist-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Publish and manage Composer packages on Packagist from the terminal: submit, update, list, info, show."
